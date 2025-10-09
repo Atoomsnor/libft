@@ -6,23 +6,11 @@
 /*   By: roversch <roversch@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/12/30 14:20:25 by roversch          #+#    #+#             */
-/*   Updated: 2025/02/18 12:59:49 by roversch         ###   ########.fr       */
+/*   Updated: 2025/10/09 13:24:38 by roversch         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "get_next_line.h"
-
-size_t	ft_strlen(const char *s)
-{
-	size_t	len;
-
-	len = 0;
-	if (!s)
-		return (len);
-	while (s[len])
-		len++;
-	return (len);
-}
 
 char	*ft_strjoin(const char *s1, const char *s2)
 {
