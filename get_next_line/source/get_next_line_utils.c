@@ -6,7 +6,7 @@
 /*   By: roversch <roversch@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/12/30 14:20:25 by roversch          #+#    #+#             */
-/*   Updated: 2025/10/09 13:24:38 by roversch         ###   ########.fr       */
+/*   Updated: 2025/10/27 12:18:08 by roversch         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,31 +32,6 @@ char	*ft_strjoin(const char *s1, const char *s2)
 		res[i++] = s2[j++];
 	res[i] = '\0';
 	return (res);
-}
-
-char	*ft_substr(char const *s, unsigned int start, size_t len)
-{
-	char	*substr;
-	size_t	s_len;
-	size_t	i;
-
-	s_len = 0;
-	i = 0;
-	if (!s)
-		return (NULL);
-	while (s[s_len])
-		s_len++;
-	if (start >= s_len)
-		return (ft_strdup(""));
-	if (start + len > s_len)
-		len = s_len - start;
-	substr = (char *)malloc(len + 1);
-	if (!substr)
-		return (NULL);
-	while (i < len)
-		substr[i++] = s[start++];
-	substr[i] = '\0';
-	return (substr);
 }
 
 char	*ft_strdup(const char *s1)
