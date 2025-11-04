@@ -12,7 +12,7 @@
 
 #include "get_next_line.h"
 
-char	*ft_strjoin(const char *s1, const char *s2)
+char	*gnl_strjoin(const char *s1, const char *s2)
 {
 	char	*res;
 	size_t	i;
@@ -34,7 +34,7 @@ char	*ft_strjoin(const char *s1, const char *s2)
 	return (res);
 }
 
-char	*ft_strdup(const char *s1)
+char	*gnl_strdup(const char *s1)
 {
 	char	*dest;
 	size_t	i;
@@ -52,7 +52,7 @@ char	*ft_strdup(const char *s1)
 	return (dest);
 }
 
-char	*ft_strchr(char *s, int c)
+char	*gnl_strchr(char *s, int c)
 {
 	if (!s)
 		return (NULL);
