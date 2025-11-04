@@ -19,7 +19,7 @@ char	*get_the_line(int fd, char *leftovers, char *buffer)
 	char	*temp_leftovers;
 
 	bytes_read = 1;
-	while (bytes_read > 0 && !ft_strchr(leftovers, '\n'))
+	while (bytes_read > 0 && !gnl_strchr(leftovers, '\n'))
 	{
 		bytes_read = read(fd, buffer, BUFFER_SIZE);
 		if (bytes_read == READ_ERROR)
@@ -28,11 +28,11 @@ char	*get_the_line(int fd, char *leftovers, char *buffer)
 			break ;
 		buffer[bytes_read] = '\0';
 		if (!leftovers)
-			leftovers = ft_strdup("");
+			leftovers = gnl_strdup("");
 		if (!leftovers)
 			return (NULL);
 		temp_leftovers = leftovers;
-		leftovers = ft_strjoin(temp_leftovers, buffer);
+		leftovers = gnl_strjoin(temp_leftovers, buffer);
 		free(temp_leftovers);
 		if (!leftovers)
 			return (NULL);
