@@ -28,9 +28,9 @@ char	*get_the_line(int fd, char *leftover, char *buffer);
 char	*store_leftovers(char **line);
 char	*get_next_line(int fd);
 size_t	ft_strlen(const char *s);
-char	*ft_strjoin(char const *s1, char const *s2);
+char	*gnl_strjoin(char const *s1, char const *s2);
 char	*ft_substr(char const *s, unsigned int start, size_t len);
-char	*ft_strdup(const char *s);
-char	*ft_strchr(char *s, int c);
+char	*gnl_strdup(const char *s);
+char	*gnl_strchr(char *s, int c);
 
 #endif
